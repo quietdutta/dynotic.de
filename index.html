@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Das Portfolio — Anirban Dutta · Robotics Software Engineer</title>
+  <meta name="description" content="Das Portfolio — the front page of Anirban Dutta: robotics software, reinforcement learning, simulation, and XR engineering from Hamburg." />
+  <meta property="og:title" content="Das Portfolio — Anirban Dutta" />
+  <meta property="og:description" content="All the code that's fit to print. Robotics software, RL and simulation engineering from Hamburg." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dynotic.de/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23fffdee'/><text x='50' y='72' font-size='64' font-family='Georgia,serif' font-weight='bold' text-anchor='middle' fill='%232c2a26'>P.</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+</head>
+<body class="loading">
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-sheet">
+      <p class="loader-title"><span id="loader-text"></span><span class="loader-caret"></span></p>
+      <p class="loader-dateline" id="loader-dateline"></p>
+    </div>
+  </div>
+  <noscript><style>#page-loader{display:none}body.loading{overflow:auto}</style></noscript>
+
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- ════════ NEWS TICKER ════════ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-item" data-i18n="ticker.text">BREAKING — Robot rehearses jet-engine surgery in simulation +++ PPO agent balances pendulum after 2M steps +++ Hamburg's bus stops now planned in VR +++ YOLO model spots cars from above +++ Student claims C++ and Python can coexist peacefully +++ Solar panels installed, planet marginally cooler +++ </span>
+      <span class="ticker-item" data-i18n="ticker.text">BREAKING — Robot rehearses jet-engine surgery in simulation +++ PPO agent balances pendulum after 2M steps +++ Hamburg's bus stops now planned in VR +++ YOLO model spots cars from above +++ Student claims C++ and Python can coexist peacefully +++ Solar panels installed, planet marginally cooler +++ </span>
+    </div>
+  </div>
+
+  <div class="paper">
+
+    <!-- ════════ MASTHEAD ════════ -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="masthead-meta" data-i18n="m.location">Hamburg, Germany</span>
+        <span class="masthead-meta masthead-issue">Vol. I · No. 1</span>
+        <div class="lang-toggle" role="group" aria-label="Language / Sprache">
+          <button type="button" id="lang-en" aria-pressed="true">EN</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" id="lang-de" aria-pressed="false">DE</button>
+        </div>
+      </div>
+
+      <h1 class="masthead-title">Das Portfolio</h1>
+      <p class="masthead-tagline" data-i18n="m.tagline">“All the Code That’s Fit to Print”</p>
+
+      <div class="dateline">
+        <span id="current-date">Wednesday, June 10, 2026</span>
+        <span class="dot" aria-hidden="true">•</span>
+        <span>dynotic.de</span>
+        <span class="dot" aria-hidden="true">•</span>
+        <span data-i18n="m.price">Price: free of charge</span>
+      </div>
+
+      <nav class="section-index" aria-label="Sections">
+        <a href="#editorial" data-page="0" data-i18n="nav.editorial">Editorial</a>
+        <a href="#experience" data-page="1" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" data-page="2" data-i18n="nav.projects">Projects</a>
+        <a href="#education" data-page="3" data-i18n="nav.education">Education</a>
+        <a href="#contact" data-page="3" data-i18n="nav.contact">Letters</a>
+      </nav>
+    </header>
+
+    <main id="main" class="book">
+
+      <div class="book-page" id="page-1">
+
+      <!-- ════════ HERO / LEAD HEADLINE ════════ -->
+      <section class="hero reveal" aria-labelledby="hero-headline">
+        <p class="kicker" data-i18n="hero.kicker">The Lead Story</p>
+        <h2 class="hero-headline" id="hero-headline">
+          <span id="typed-text" data-i18n="hero.headline">Notes on Making Machines Move</span><span class="cursor" aria-hidden="true"></span>
+        </h2>
+        <p class="hero-deck" data-i18n="hero.deck">Robotics in simulation, city infrastructure in XR, the occasional solar panel — built quietly in Hamburg.</p>
+        <p class="byline" data-i18n="hero.byline">By ANIRBAN DUTTA — Robotics Desk, Hamburg</p>
+      </section>
+
+      <!-- ════════ FRONT PAGE GRID: EDITORIAL + SIDEBAR ════════ -->
+      <section class="front-grid" id="editorial">
+
+        <article class="editorial reveal" aria-labelledby="editorial-title">
+          <header class="article-head">
+            <p class="kicker kicker-left" data-i18n="ed.kicker">From the Editor</p>
+            <h3 class="article-headline" id="editorial-title" data-i18n="ed.title">The Work Should Speak First</h3>
+          </header>
+
+          <div class="editorial-body">
+            <p class="dropcap" data-i18n="ed.p1">HAMBURG — I study engineering sciences at TUHH and spend most of my time on software that meets the physical world: a policy that moves a joint, a model that reads a drone image, a pipeline that helps keep an engine flying. Most of it is simulation — the patient business of letting things fail a thousand times cheaply before they may fail once, expensively.</p>
+            <p data-i18n="ed.p2">This page is set like a newspaper so the work can carry the story; the sections below hold the positions, the projects and the tools, and they say it better than I would. What began with solar panels on school roofs continues with robot arms — the thread is the same: understand a system from the ground up, then build something real. I’m looking for work in robotics simulation.</p>
+          </div>
+
+          <figure class="hero-figure" role="img" data-i18n-aria="ed.figalt" aria-label="Animated ASCII rendering of a robot arm waving its gripper">
+            <pre id="ascii-arm" class="ascii-art" aria-hidden="true"></pre>
+            <figcaption data-i18n="ed.figcaption">fig. 1 — A robot arm in twelve shades of punctuation. After a1k0n’s spinning donut.</figcaption>
+          </figure>
+        </article>
+
+        <!-- ── SKILLS SIDEBAR ── -->
+        <aside class="sidebar reveal" id="skills" aria-labelledby="sidebar-title">
+          <h3 class="sidebar-title" id="sidebar-title" data-i18n="sb.title">Skills, at a Glance</h3>
+
+          <div class="sidebar-group">
+            <h4 data-i18n="sb.prog">Programming</h4>
+            <ul class="chip-list">
+              <li>Python</li><li>C</li><li>C++</li><li>LaTeX</li><li>HTML/CSS</li>
+            </ul>
+            <p class="sidebar-note" data-i18n="sb.prog.note">Working knowledge: C#, Kotlin, JavaScript</p>
+          </div>
+
+          <div class="sidebar-group">
+            <h4 data-i18n="sb.ml">ML &amp; Robotics</h4>
+            <ul class="chip-list">
+              <li>PyTorch</li><li>NumPy</li><li>Gymnasium (RL)</li><li>SLAM</li><li>GeoPandas</li><li>Unity</li><li>AR Foundation</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-group">
+            <h4 data-i18n="sb.tools">Tools</h4>
+            <ul class="chip-list">
+              <li>Docker</li><li>Git</li><li>PostgreSQL</li><li>TensorBoard</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-group">
+            <h4 data-i18n="sb.lang">Languages</h4>
+            <ul class="plain-list">
+              <li data-i18n="sb.lang.1">English (C2)</li>
+              <li data-i18n="sb.lang.2">German (B1 passive / A2 active)</li>
+              <li data-i18n="sb.lang.3">Mandarin (HSK 2) · Spanish (A2) · Thai (A1)</li>
+              <li data-i18n="sb.lang.4">Native: Bengali, Hindi, Tamil</li>
+            </ul>
+          </div>
+
+          <div class="weather-box">
+            <h4 data-i18n="sb.weather.title">Today’s Forecast</h4>
+            <p data-i18n="sb.weather.body">Scattered segfaults in the morning, clearing by afternoon. Compiler warnings expected to persist through the weekend.</p>
+          </div>
+        </aside>
+      </section>
+
+      </div>
+
+      <div class="book-page" id="page-2">
+
+      <!-- ════════ EXPERIENCE ════════ -->
+      <section class="band" id="experience" aria-labelledby="experience-title">
+        <header class="section-head reveal">
+          <h2 id="experience-title" data-i18n="exp.title">Experience</h2>
+        </header>
+        <p class="section-sub reveal" data-i18n="exp.sub">Feature stories from the field</p>
+
+        <article class="story reveal" aria-labelledby="exp0-headline">
+          <p class="story-dateline"><span data-i18n="exp0.place">HAMBURG</span> — <span data-i18n="exp0.dates">Jun 2026 – present</span></p>
+          <h3 class="article-headline" id="exp0-headline" data-i18n="exp0.headline">Teaching Robots to Repair Jet Engines From the Inside</h3>
+          <p class="role-line" data-i18n="exp0.role">Working Student (Werkstudent), Robotics Team — DLR Institute of Maintenance, Repair and Overhaul (MRO), Hamburg · Project GreenMES</p>
+          <div class="story-body story-cols">
+            <p data-i18n="exp0.p1">GreenMES is a joint project of the German Aerospace Center’s Institute of Maintenance, Repair and Overhaul, Lufthansa Technik and TUHH’s Institute of Aircraft Production Technology: repairing aircraft-engine compressor blades while they remain installed — no disassembly, no downtime measured in weeks.</p>
+            <p data-i18n="exp0.p2">Blades deep inside a high-pressure compressor can only be reached through openings a few centimetres wide; that demands miniaturized kinematics, and a great deal of simulation. My part: building and validating the robotic workflows in NVIDIA Isaac Sim and ROS 2 before they ever touch an engine.</p>
+          </div>
+          <ul class="chip-list story-tags">
+            <li>Isaac Sim</li><li>ROS 2</li><li>Simulation</li><li>Aerospace MRO</li><li>Python</li><li>C++</li>
+          </ul>
+          <p class="story-more"><a href="https://www.tuhh.de/ifpt/en/translate-to-english-forschung/translate-to-english-forschungsprojekte/translate-to-english-laufende-projekte/translate-to-english-holelistic-1-1" rel="noopener" target="_blank" data-i18n="exp0.link">GreenMES — project page ↗</a></p>
+        </article>
+
+        <article class="story reveal" aria-labelledby="exp1-headline">
+          <p class="story-dateline"><span data-i18n="exp1.place">HAMBURG</span> — <span data-i18n="exp1.dates">Feb 2026 – present</span></p>
+          <h3 class="article-headline" id="exp1-headline" data-i18n="exp1.headline">Molecular Dynamics Meets Open Source at TUHH</h3>
+          <p class="role-line" data-i18n="exp1.role">Research Assistant (HiWi), MAICoS — Molecular Analysis for Interfacial and Confined Systems · 20 hrs/month</p>
+          <div class="story-body">
+            <p data-i18n="exp1.p1">MAICoS is an open-source Python toolkit, developed at TUHH, for analyzing molecular-dynamics simulations of interfacial and confined systems. The work here: new analysis modules and simulation pipelines for materials-science research — public and peer-reviewed.</p>
+          </div>
+          <ul class="chip-list story-tags">
+            <li>Python</li><li>NumPy</li><li>Open Source</li><li>MD Simulation</li>
+          </ul>
+        </article>
+
+        <article class="story reveal" aria-labelledby="exp2-headline">
+          <p class="story-dateline"><span data-i18n="exp2.place">HAMBURG</span> — <span data-i18n="exp2.dates">Jul 2024 – Sep 2025</span></p>
+          <h3 class="article-headline" id="exp2-headline" data-i18n="exp2.headline">The City That Plans Its Bus Stops in Virtual Reality</h3>
+          <p class="role-line" data-i18n="exp2.role">Working Student, XR DigiLab — LSBG (Hamburg’s Agency for Roads, Bridges and Waters) · 20 hrs/week</p>
+          <div class="story-body story-cols">
+            <p data-i18n="exp2.p1">Fourteen months of open-source Unity and WebXR applications for the City of Hamburg — among them a 3D CAD editor for bus-stop planning on Meta Quest 2 and Apple Vision Pro, developed under the Hamburg-Takt initiative.</p>
+            <p data-i18n="exp2.p2">On the research side: YOLO models trained on drone imagery to classify vehicles for smart-traffic studies, and Munich’s open-source traffic portal DAVe rebuilt for Hamburg’s digital-twin data layer — Docker, Java, PostgreSQL and Keycloak included.</p>
+            <p data-i18n="exp2.p3">And an indoor-navigation app in Unity with AR Foundation and Cloud Anchors, guiding visitors through public buildings by SLAM-based spatial anchoring.</p>
+          </div>
+          <ul class="chip-list story-tags">
+            <li>Unity</li><li>WebXR</li><li>YOLO</li><li>Docker</li><li>Java</li><li>PostgreSQL</li><li>Keycloak</li><li>AR Foundation</li><li>SLAM</li>
+          </ul>
+        </article>
+      </section>
+
+      </div>
+
+      <div class="book-page" id="page-3">
+
+      <!-- ════════ FOLD ════════ -->
+      <div class="fold reveal" aria-hidden="true">
+        <span class="fold-label" data-i18n="fold.label">✂ — below the fold — </span>
+      </div>
+
+      <!-- ════════ PROJECTS ════════ -->
+      <section class="band" id="projects" aria-labelledby="projects-title">
+        <header class="section-head reveal">
+          <h2 id="projects-title" data-i18n="proj.title">Projects</h2>
+        </header>
+        <p class="section-sub reveal" data-i18n="proj.sub">Published work &amp; upcoming editions</p>
+
+        <div class="project-grid">
+          <article class="card card-featured reveal" aria-labelledby="proj1-title">
+            <p class="card-meta"><span class="stamp stamp-live" data-i18n="proj1.stamp">Published</span> <span data-i18n="proj1.date">March 2026 · Bachelor-thesis groundwork</span></p>
+            <h3 class="card-headline" id="proj1-title" data-i18n="proj1.title">PPO, From Scratch</h3>
+            <p class="card-body" data-i18n="proj1.body">PPO-Clip (Schulman et al., 2017) implemented in plain PyTorch for Gymnasium’s Pendulum-v1, without RL frameworks — an exercise in understanding every moving part. The architecture is laid out for 6-DOF joint control of the PAROL6 desktop robot arm, with modular environment wrappers and a sim-to-real transfer plan built on domain randomization.</p>
+            <ul class="chip-list"><li>PyTorch</li><li>Gymnasium</li><li>Reinforcement Learning</li><li>Python</li></ul>
+          </article>
+
+          <article class="card reveal" aria-labelledby="proj2-title">
+            <p class="card-meta"><span class="stamp stamp-live" data-i18n="proj2.stamp">Archive</span> <span data-i18n="proj2.date">Aug 2019 – Aug 2021 · Founder</span></p>
+            <h3 class="card-headline" id="proj2-title" data-i18n="proj2.title">Thirty Students, Four Countries, One Sun</h3>
+            <p class="card-body" data-i18n="proj2.body">Before the robots, renewable energy: LEAP, a student environmental initiative — thirty students in four countries putting solar panels on school roofs, and €3,000 crowdfunded for lake-restoration projects together with the Rotary Club and the IIT Alumni Association.</p>
+            <ul class="chip-list"><li>Leadership</li><li>Crowdfunding</li><li>Solar</li></ul>
+          </article>
+        </div>
+
+        <!-- ── PIPELINE ── -->
+        <header class="section-head section-head-minor reveal">
+          <h2 data-i18n="pp.title">In the Pipeline — Coming Editions</h2>
+        </header>
+        <p class="section-sub reveal" data-i18n="pp.sub">Four robotics-simulation builds, scheduled for print</p>
+
+        <div class="project-grid pipeline-grid">
+
+          <article class="card card-pipeline reveal" aria-labelledby="pp1-title">
+            <p class="card-meta"><span class="stamp" data-i18n="pp.stamp">Planned</span> <span data-i18n="pp1.date">Q3 2026 · ~10 weeks</span></p>
+            <h3 class="card-headline" id="pp1-title" data-i18n="pp1.title">PAROL6 Grasp Lab — Sim-to-Real Pick &amp; Place</h3>
+            <p class="card-body" data-i18n="pp1.body">A complete manipulation pipeline for the PAROL6 desktop arm: URDF modeling, motion planning with MoveIt2 on ROS 2, and a reinforcement-learning grasp policy trained in NVIDIA Isaac Lab with domain randomization — benchmarked against the classical planner before a staged sim-to-real transfer. Builds directly on the from-scratch PPO work above.</p>
+            <ul class="chip-list"><li>ROS 2</li><li>MoveIt2</li><li>Isaac Sim / Lab</li><li>URDF</li><li>PyTorch</li><li>C++ / Python</li></ul>
+            <p class="editors-note"><em data-i18n="pp.note.label">Editor’s note:</em> <span data-i18n="pp1.note">Manipulation plus sim-to-real is the single most requested portfolio piece in robotics-simulation interviews — and continuing an existing project shows follow-through.</span></p>
+          </article>
+
+          <article class="card card-pipeline reveal" aria-labelledby="pp2-title">
+            <p class="card-meta"><span class="stamp" data-i18n="pp.stamp">Planned</span> <span data-i18n="pp2.date">Q4 2026 · ~12 weeks</span></p>
+            <h3 class="card-headline" id="pp2-title" data-i18n="pp2.title">Aisle Nine — Autonomous Warehouse Navigation in Isaac Sim</h3>
+            <p class="card-body" data-i18n="pp2.body">A differential-drive mobile robot navigating a photorealistic warehouse in NVIDIA Isaac Sim: Nav2 with custom behavior trees, costmap tuning for dynamic obstacles (forklifts, pedestrians), and fused 2D-lidar + depth-camera perception. Ships with reproducible benchmark scenarios — success rate, time-to-goal — and Docker-based CI.</p>
+            <ul class="chip-list"><li>ROS 2</li><li>Nav2</li><li>Isaac Sim</li><li>Behavior Trees</li><li>Sensor Fusion</li><li>Docker</li></ul>
+            <p class="editors-note"><em data-i18n="pp.note.label">Editor’s note:</em> <span data-i18n="pp2.note">Nav2 plus Isaac Sim mirrors the exact production stack of warehouse-robotics teams across the US and EU; metrics and CI make it read like industry work, not a tutorial.</span></p>
+          </article>
+
+          <article class="card card-pipeline reveal" aria-labelledby="pp3-title">
+            <p class="card-meta"><span class="stamp" data-i18n="pp.stamp">Planned</span> <span data-i18n="pp3.date">Q1 2027 · ~8 weeks</span></p>
+            <h3 class="card-headline" id="pp3-title" data-i18n="pp3.title">FuseKF — Sensor-Fusion Localization in Modern C++</h3>
+            <p class="card-body" data-i18n="pp3.body">An Extended and an Unscented Kalman filter written from first principles in modern C++ as ROS 2 nodes, fusing wheel odometry, IMU and GPS. Validated in Gazebo and on recorded rosbags, benchmarked head-to-head against the standard robot_localization package — with RViz visualizations and unit-tested math.</p>
+            <ul class="chip-list"><li>C++17</li><li>ROS 2</li><li>Gazebo</li><li>Eigen</li><li>robot_localization</li><li>GTest</li></ul>
+            <p class="editors-note"><em data-i18n="pp.note.label">Editor’s note:</em> <span data-i18n="pp3.note">From-scratch state estimation in C++ answers the two questions every robotics interviewer asks: can you do the math, and can you write production C++?</span></p>
+          </article>
+
+          <article class="card card-pipeline reveal" aria-labelledby="pp4-title">
+            <p class="card-meta"><span class="stamp" data-i18n="pp.stamp">Planned</span> <span data-i18n="pp4.date">Q2 2027 · ~8 weeks</span></p>
+            <h3 class="card-headline" id="pp4-title" data-i18n="pp4.title">SynthSet — Synthetic Training Data with Isaac Sim Replicator</h3>
+            <p class="card-body" data-i18n="pp4.body">A domain-randomized synthetic-data factory built on Isaac Sim Replicator: procedurally varied lighting, textures and camera poses generate labeled datasets for a YOLO detector, deployed as a real-time ROS 2 perception node. The headline experiment quantifies the synthetic-to-real gap against a hand-labeled validation set — a continuation of the drone-imagery YOLO work for the City of Hamburg above.</p>
+            <ul class="chip-list"><li>Isaac Sim Replicator</li><li>YOLO</li><li>PyTorch</li><li>ROS 2</li><li>Python</li></ul>
+            <p class="editors-note"><em data-i18n="pp.note.label">Editor’s note:</em> <span data-i18n="pp4.note">Synthetic data is one of the fastest-growing line items in robotics budgets; pairing it with real YOLO experience from a city government makes a rare, credible story.</span></p>
+          </article>
+        </div>
+      </section>
+
+      </div>
+
+      <div class="book-page" id="page-4">
+
+      <!-- ════════ EDUCATION ════════ -->
+      <section class="band" id="education" aria-labelledby="education-title">
+        <header class="section-head reveal">
+          <h2 id="education-title" data-i18n="edu.title">The Record — Education</h2>
+        </header>
+        <div class="edu-grid">
+          <article class="edu-item reveal">
+            <h3 data-i18n="edu1.degree">B.Sc. Engineering Sciences</h3>
+            <p class="edu-school" data-i18n="edu1.school">Hamburg University of Technology (TUHH)</p>
+            <p class="edu-meta" data-i18n="edu1.meta">Oct 2022 – present · current grade 2.4</p>
+          </article>
+          <article class="edu-item reveal">
+            <h3 data-i18n="edu2.degree">International Baccalaureate Diploma</h3>
+            <p class="edu-school" data-i18n="edu2.school">The International School Bangalore</p>
+            <p class="edu-meta" data-i18n="edu2.meta">Aug 2019 – Jun 2021 · German grade equivalent 2.1</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ════════ FOOTER / CONTACT ════════ -->
+      <footer class="footer" id="contact" aria-labelledby="contact-title">
+      <header class="section-head section-head-invert reveal">
+        <h2 id="contact-title" data-i18n="contact.title">Letters to the Editor</h2>
+      </header>
+      <p class="contact-pitch reveal" data-i18n="contact.pitch">Hiring for robotics simulation? The editor responds within one business day.</p>
+      <ul class="contact-links reveal">
+        <li><a href="mailto:anirban.dutta@tuhh.de">anirban.dutta@tuhh.de</a></li>
+        <li><a href="https://github.com/quietdutta" rel="noopener" target="_blank">GitHub — quietdutta</a></li>
+        <li><a href="https://www.linkedin.com/in/quietdutta" rel="noopener" target="_blank">LinkedIn — quietdutta</a></li>
+      </ul>
+      <p class="colophon" data-i18n="contact.colophon">Das Portfolio is published continuously at dynotic.de. Set in Playfair Display &amp; Inter. Printed in your browser; no trees were harmed. © 2026 Anirban Dutta.</p>
+      </footer>
+
+      </div>
+
+    </main>
+
+    <nav class="page-controls" aria-label="Pages">
+      <button type="button" id="page-prev" data-i18n="book.prev">← Previous page</button>
+      <span class="page-indicator" id="page-indicator" aria-live="polite"></span>
+      <button type="button" id="page-next" data-i18n="book.next">Next page →</button>
+    </nav>
+  </div>
+
+  <script src="js/i18n.js?v=5"></script>
+  <script src="js/flip.js?v=5"></script>
+  <script src="js/loader.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
+  <script src="js/book.js?v=5"></script>
+  <script src="js/ascii-arm.js?v=5"></script>
+</body>
+</html>
