@@ -381,6 +381,9 @@ body.loading { overflow: hidden; }
   border-bottom: 1px solid var(--ink);
 }
 
+/* the wide ASCII <pre> must never set the column's minimum width */
+.front-grid > * { min-width: 0; }
+
 .editorial { padding: 2.2rem 2.2rem 2.4rem; }
 
 .article-head { margin-bottom: 1.2rem; }
