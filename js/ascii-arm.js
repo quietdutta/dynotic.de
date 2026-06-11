@@ -133,13 +133,31 @@
 
   /* ── sizing: fit W columns into the figure width ────────────── */
 
+  function measureAdvance() {
+    // actual glyph advance of the resolved monospace font, in em
+    var probe = document.createElement("span");
+    probe.style.cssText =
+      "position:absolute;visibility:hidden;white-space:pre;font-size:100px;" +
+      "font-family:" + getComputedStyle(pre).fontFamily + ";";
+    probe.textContent = "##########";
+    document.body.appendChild(probe);
+    var adv = probe.getBoundingClientRect().width / 10 / 100;
+    document.body.removeChild(probe);
+    return adv > 0 ? adv : 0.602;
+  }
+
+  var advance = null;
+  var lastFitW = 0;
+
   function fit() {
     var box = pre.parentElement;
     var w = box.clientWidth
       - parseFloat(getComputedStyle(box).paddingLeft)
       - parseFloat(getComputedStyle(box).paddingRight);
-    if (w <= 0) return;
-    var fs = w / (W * 0.602); // monospace advance ≈ 0.602em
+    if (w <= 0 || Math.abs(w - lastFitW) < 1) return; // guard refit loops
+    lastFitW = w;
+    if (advance === null) advance = measureAdvance();
+    var fs = w / (W * advance);
     pre.style.fontSize = fs + "px";
     pre.style.lineHeight = fs + "px";
   }
